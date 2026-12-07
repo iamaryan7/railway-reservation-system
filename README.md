@@ -117,7 +117,7 @@ railway-reservation/
 
 ### Prerequisites
 
-- Java 21+
+- Java 25+
 - Maven 3.8+
 - Node.js 18+ and npm
 
@@ -126,8 +126,10 @@ railway-reservation/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Adi1-jadhav/railway-reservation.git
+
+git clone https://github.com/iamaryan7/railway-reservation.git
 cd railway-reservation
+
 ```
 
 ---
