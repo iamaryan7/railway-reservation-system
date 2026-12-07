@@ -47,7 +47,7 @@ A full-stack **microservices-based Railway Reservation System** built with **Spr
 ## 🛠️ Tech Stack
 
 ### Backend
-- **Java 21**
+- **Java 25**
 - **Spring Boot 3.2.4**
 - **Spring Cloud 2023.0.0** (Eureka, Gateway)
 - **Spring Security** with **JWT** (HS256)
